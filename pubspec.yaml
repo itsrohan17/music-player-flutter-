@@ -1,0 +1,28 @@
+name: my_first_app
+description: "A new Flutter music player project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.4 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+  permission_handler: ^11.3.1
+  smooth_page_indicator: ^1.1.0
+  file_picker: ^8.0.5
+  on_audio_query: ^2.9.0
+  just_audio: ^0.9.42
+  just_audio_background: ^0.0.1-beta.13
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
